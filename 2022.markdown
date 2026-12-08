@@ -4,10 +4,15 @@ title: 2022
 permalink: /2022/
 ---
 
-The 2022 edition of the Green IT Summer School took place from 20/06/2022 to 24/06/2022 in Anglet, France.
+The 2022 edition of the Green IT Summer School took place in Anglet, France.
 
-School's webpage (in French): [https://formation.univ-pau.fr/fr/catalogue/summer-winter-schools/green-it-numerique-responsable/edition2022.html](https://formation.univ-pau.fr/fr/catalogue/summer-winter-schools/green-it-numerique-responsable/edition2022.html)
+Dates
+: 20–24 June 2022
 
-Local organization committee:
+Website
+: [formation.univ-pau.fr](https://formation.univ-pau.fr/fr/catalogue/summer-winter-schools/green-it-numerique-responsable/edition2022.html) (in French)
+
+## Local organization committee
+
 - Adel Noureddine
 - Olivier Le Goaër

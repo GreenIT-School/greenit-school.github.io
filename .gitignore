@@ -1,2 +1,7 @@
 .vscode
 .idea/
+_site/
+.jekyll-cache/
+.sass-cache/
+Gemfile.lock
+.claude/

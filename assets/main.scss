@@ -1,0 +1,232 @@
+---
+# Only the main Sass file needs front matter (the dashes are enough)
+---
+
+// Minima variables, set before the theme is imported.
+// Fonts stay on the system stack: no web font to download.
+$base-font-size:   17px;
+$base-line-height: 1.65;
+$text-color:       #1c1f1d;
+$background-color: #ffffff;
+$brand-color:      #1f7a4d;
+$grey-color:       #6b716d;
+$content-width:    720px;
+
+@import "minima";
+
+// Colours as custom properties. Light theme only.
+:root {
+  color-scheme: light;
+  --bg: #{$background-color};
+  --text: #{$text-color};
+  --muted: #5d645f;
+  --accent: #{$brand-color};
+  --accent-strong: #145236;
+  --rule: #e2e7e3;
+  --surface: #f4f7f5;
+}
+
+body {
+  color: var(--text);
+  background-color: var(--bg);
+  -webkit-font-smoothing: antialiased;
+}
+
+h1, h2, h3, h4 {
+  font-weight: 600;
+  letter-spacing: -0.015em;
+  line-height: 1.25;
+}
+
+a,
+a:visited {
+  color: var(--accent);
+}
+
+a:hover {
+  color: var(--accent-strong);
+}
+
+// Links inside text get a soft underline so they don't rely on colour alone.
+.page-content a {
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.2em;
+  text-decoration-color: color-mix(in srgb, currentColor 40%, transparent);
+
+  &:hover {
+    text-decoration-color: currentColor;
+  }
+}
+
+/**
+ * Header
+ */
+.site-header {
+  border-top: 3px solid var(--accent);
+  border-bottom: 1px solid var(--rule);
+}
+
+.site-title,
+.site-nav {
+  line-height: 56px;
+}
+
+.site-title {
+  font-size: 1.25em;
+  font-weight: 600;
+  letter-spacing: -0.02em;
+
+  &,
+  &:visited {
+    color: var(--text);
+  }
+
+  &:hover {
+    color: var(--accent);
+    text-decoration: none;
+  }
+}
+
+.site-nav {
+  .page-link {
+    color: var(--muted);
+    font-size: 0.94em;
+
+    &:visited {
+      color: var(--muted);
+    }
+
+    &:hover {
+      color: var(--accent);
+      text-decoration: none;
+    }
+
+    &:not(:last-child) {
+      margin-right: 16px;
+    }
+  }
+
+  @include media-query($on-palm) {
+    line-height: $base-line-height;
+    background-color: var(--bg);
+    border-color: var(--rule);
+
+    .menu-icon > svg {
+      fill: var(--muted);
+    }
+
+    .page-link:not(:last-child) {
+      margin-right: 0;
+    }
+  }
+}
+
+/**
+ * Page content
+ */
+.post-header {
+  margin-bottom: $spacing-unit * 0.75;
+}
+
+.post-title {
+  font-size: 2.25em;
+  font-weight: 700;
+  letter-spacing: -0.03em;
+  line-height: 1.1;
+}
+
+.home h2,
+.post-content h2 {
+  font-size: 1.3em;
+  margin-top: 2.2em;
+  margin-bottom: 0.6em;
+
+  &:first-child {
+    margin-top: 0;
+  }
+}
+
+// Editions list on the homepage: one row per edition, separated by thin rules.
+.editions {
+  list-style: none;
+  margin-left: 0;
+  border-top: 1px solid var(--rule);
+
+  li {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    gap: 0.25em 0.75em;
+    padding: 0.55em 0;
+    border-bottom: 1px solid var(--rule);
+  }
+
+  // Every row is a link, so the underline only appears on hover.
+  a {
+    text-decoration-color: transparent;
+  }
+}
+
+.tag {
+  font-size: 0.78em;
+  line-height: 1.6;
+  color: var(--accent);
+  background: var(--surface);
+  border: 1px solid var(--rule);
+  border-radius: 999px;
+  padding: 0 0.7em;
+  white-space: nowrap;
+}
+
+// Key facts on edition pages (dates, language, website).
+.post-content dl {
+  display: grid;
+  grid-template-columns: max-content 1fr;
+  gap: 0.35em 1.5em;
+  padding: 1em 1.25em;
+  margin-bottom: $spacing-unit;
+  background: var(--surface);
+  border: 1px solid var(--rule);
+  border-radius: 10px;
+
+  dt {
+    color: var(--muted);
+  }
+
+  dd {
+    margin: 0;
+    min-width: 0;
+    overflow-wrap: anywhere;
+  }
+}
+
+/**
+ * Footer
+ */
+.site-footer {
+  border-top: 1px solid var(--rule);
+  padding: $spacing-unit * 0.75 0;
+}
+
+.footer-text {
+  margin: 0;
+  font-size: 0.9em;
+  color: var(--muted);
+}
+
+/**
+ * 404 page
+ */
+.error-404 {
+  margin: 10px auto;
+  max-width: 600px;
+  text-align: center;
+
+  h1 {
+    margin: 30px 0;
+    font-size: 4em;
+    line-height: 1;
+    letter-spacing: -1px;
+  }
+}

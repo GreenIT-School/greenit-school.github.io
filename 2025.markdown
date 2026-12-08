@@ -4,11 +4,16 @@ title: 2025
 permalink: /2025/
 ---
 
-The 2025 edition of the Green IT Summer School took place from 23/06/2025 to 27/06/2025 in Rennes, France.
+The 2025 edition of the Green IT Summer School took place in Rennes, France.
 
-School's webpage (in French): [https://ecolegreenit25.sciencesconf.org//](https://ecolegreenit25.sciencesconf.org/)
+Dates
+: 23–27 June 2025
 
-Local organization committee:
+Website
+: [ecolegreenit25.sciencesconf.org](https://ecolegreenit25.sciencesconf.org/) (in French)
+
+## Local organization committee
+
 - Nicolas Beuve
 - Maxime Pelcat
 - Muriel Pressigout

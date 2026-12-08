@@ -1,0 +1,13 @@
+---
+layout: page
+title: 2027
+permalink: /2027/
+---
+
+The 2027 edition of the Green IT Summer School took place in July 2027 in Bayonne, France.
+
+This edition will be 100% in English, and open for international participants.
+
+Local organization committee:
+- Olivier Le Goaër
+- Adel Noureddine

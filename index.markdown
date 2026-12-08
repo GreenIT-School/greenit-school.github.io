@@ -12,13 +12,13 @@ The school invites a diverse range of speakers (professors, researchers, and pro
 
 ## Editions
 
-- **[2027 — Bayonne, France](/2027)** <span class="tag">International · in English</span>
-- [2026 — Paris, France](/2026) <span class="tag">International · in English</span>
-- [2025 — Rennes, France](/2025)
-- [2024 — Nantes, France](/2024)
-- [2023 — Pau, France](/2023)
-- [2022 — Anglet, France](/2022)
-- [2021 — Anglet, France](/2021)
+- **[2027 - Bayonne, France](/2027)** <span class="tag">International, in English</span>
+- [2026 - Paris, France](/2026) <span class="tag">International, in English</span>
+- [2025 - Rennes, France](/2025)
+- [2024 - Nantes, France](/2024)
+- [2023 - Pau, France](/2023)
+- [2022 - Anglet, France](/2022)
+- [2021 - Anglet, France](/2021)
 {: .editions}
 
 ## Steering committee

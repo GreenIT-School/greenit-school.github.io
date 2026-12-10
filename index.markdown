@@ -2,6 +2,9 @@
 layout: home
 ---
 
+![Green IT Summer School]({{ "/assets/images/banner-web.svg" | relative_url }})
+{: .home-banner}
+
 ## About
 
 The Green IT Summer School is a thematic school designed to train engineers, researchers, developers, and academic and industrial stakeholders on the challenges, tools, and solutions surrounding Green IT.
